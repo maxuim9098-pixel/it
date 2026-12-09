@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<title>IT-курси з Максимом Сергійовичем</title>
+<meta name="claude:search" content="Сайт з IT-курсів викладача Максима Сергійовича. На сторінці є блок «Про мене» та внизу вибір теми курсу: веб-розробка, Python, дизайн, бази даних. Світлий стильний лендинг українською.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Unbounded:wght@600;700&display=swap">
+<style>
+:root{--bg:#f3f6fb;--card:#fff;--ink:#14213d;--muted:#5b6780;--accent:#2563eb;--accent2:#e8efff;--line:#d8e0ee;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1424;--card:#172038;--ink:#eef2fb;--muted:#9aa7c4;--accent:#6c9bff;--accent2:#1f2c4f;--line:#2a3658}}
+:root[data-theme="dark"]{--bg:#0e1424;--card:#172038;--ink:#eef2fb;--muted:#9aa7c4;--accent:#6c9bff;--accent2:#1f2c4f;--line:#2a3658}
+*{box-sizing:border-box}
+body{margin:0;background-color:var(--bg);background-image:radial-gradient(ellipse 60% 45% at 10% 0%,color-mix(in srgb,var(--accent) 26%,transparent),transparent),radial-gradient(ellipse 50% 40% at 95% 20%,color-mix(in srgb,#8b5cf6 20%,transparent),transparent),radial-gradient(ellipse 60% 40% at 50% 105%,color-mix(in srgb,#14b8a6 18%,transparent),transparent),linear-gradient(color-mix(in srgb,var(--accent) 9%,transparent) 1px,transparent 1px),linear-gradient(90deg,color-mix(in srgb,var(--accent) 9%,transparent) 1px,transparent 1px);background-size:100% 100%,100% 100%,100% 100%,32px 32px,32px 32px;background-attachment:fixed;color:var(--ink);font:17px/1.7 "Manrope","Segoe UI",system-ui,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:860px;margin:0 auto;padding:0 20px}
+.hero{padding:64px 0 36px;position:relative}
+html::before{content:"";position:fixed;inset:-200px;background:var(--accent);opacity:.1;pointer-events:none;z-index:-1;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cg font-family='monospace' font-size='20' font-weight='700' fill='black'%3E%3Ctext x='14' y='34'%3E{ }%3C/text%3E%3Ctext x='104' y='70'%3E/%3E%3C/text%3E%3Ctext x='28' y='116'%3E=%3E%3C/text%3E%3Ctext x='112' y='148'%3E();%3C/text%3E%3Ctext x='60' y='172'%3E[ ]%3C/text%3E%3Ctext x='140' y='20'%3E01%3C/text%3E%3C/g%3E%3C/svg%3E") 0 0/180px 180px repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cg font-family='monospace' font-size='20' font-weight='700' fill='black'%3E%3Ctext x='14' y='34'%3E{ }%3C/text%3E%3Ctext x='104' y='70'%3E/%3E%3C/text%3E%3Ctext x='28' y='116'%3E=%3E%3C/text%3E%3Ctext x='112' y='148'%3E();%3C/text%3E%3Ctext x='60' y='172'%3E[ ]%3C/text%3E%3Ctext x='140' y='20'%3E01%3C/text%3E%3C/g%3E%3C/svg%3E") 0 0/180px 180px repeat;animation:drift 60s linear infinite}
+@keyframes drift{to{transform:translate(180px,180px)}}
+@media (prefers-reduced-motion:reduce){html::before{animation:none}}
+body::before{content:"IT-курс";position:fixed;inset:0;display:flex;align-items:center;justify-content:center;font:800 clamp(80px,22vw,260px)/1 Georgia,"Times New Roman",serif;color:var(--accent);opacity:.07;white-space:nowrap;pointer-events:none;z-index:-1}
+.hero::after{content:"</>";position:absolute;right:0;top:20px;font:700 clamp(60px,14vw,130px)/1 Consolas,"Courier New",monospace;color:var(--accent);opacity:.13;pointer-events:none}
+.hero h1{font:700 clamp(28px,5.4vw,46px)/1.2 "Unbounded","Segoe UI",Arial,sans-serif;letter-spacing:-.02em;margin:0 0 18px;max-width:18ch}
+.hero p{color:var(--muted);font-size:19px;max-width:54ch;margin:0}
+.about{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px;margin:24px 0}
+.about h2,.topics h2{font:600 22px/1.3 "Unbounded","Segoe UI",Arial,sans-serif;letter-spacing:-.01em;margin:0 0 16px}
+.name{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:14px}
+.name div{background:var(--accent2);border-radius:8px;padding:10px 14px}
+.name small{display:block;color:var(--muted);font-size:13px;font-weight:600;margin-bottom:2px}
+.name b{font-size:19px;font-weight:700}
+.about p{margin:0 0 14px;max-width:68ch}
+.topics{padding:20px 0 60px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.tabs button{font:inherit;font-size:16px;font-weight:600;cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:9px 16px;border-radius:999px}
+.tabs button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+.panel h3{margin:0 0 10px;font:600 19px/1.3 "Unbounded","Segoe UI",Arial,sans-serif}
+.panel p{margin:0 0 12px;color:var(--muted);max-width:62ch}
+.panel ul{margin:0 0 18px;padding-left:22px}
+.panel li{margin-bottom:6px}
+.panel li::marker{color:var(--accent)}
+::selection{background:var(--accent);color:#fff}
+.meta{display:inline-block;font-weight:700;font-size:14px;color:var(--accent);background:var(--accent2);padding:5px 14px;border-radius:999px;margin-bottom:6px}
+.panel .extra{margin:14px 0 0;padding-top:14px;border-top:1px solid var(--line);font-size:16px}
+footer{text-align:center;color:var(--muted);font-size:14px;padding:0 0 30px}
+</style>
+</head>
+<body>
+<main>
+<header class="hero">
+<h1>IT-курси з Максимом Сергійовичем</h1>
+<p>Навчайся IT разом зі мною. Практичні курси для початківців: від першого рядка коду до власного проєкту.</p>
+</header>
+
+<section class="about" id="about">
+<h2>Про мене</h2>
+<div class="name">
+<div><small>Ім’я</small><b>Максим</b></div>
+<div><small>По батькові</small><b>Сергійович</b></div>
+<div><small>Вік</small><b>25 років</b></div>
+<div><small>Досвід</small><b>10 років</b></div>
+</div>
+<p>Мене звати Максим Сергійович, мені 25 років, а мій досвід — 10 років. Я викладаю IT-курси та допомагаю студентам крок за кроком освоїти технології. Пояснюю просто, з прикладами та практикою.</p>
+<p>Моя мета — щоб кожен, хто приходить на курс, не просто прослухав теорію, а навчився самостійно створювати корисні речі: сайти, програми й невеликі проєкти для себе чи для роботи. Я вірю, що програмування доступне всім, хто готовий вчитися і не боїться помилок.</p>
+<p>На заняттях ми розбираємо складні теми простою мовою, багато практики і мало зайвих слів. Ви можете ставити будь-які запитання, а після кожного уроку отримуєте завдання, щоб закріпити знання.</p>
+</section>
+
+<section class="about" id="how">
+<h2>Як проходить навчання</h2>
+<p>Кожен курс складається з коротких уроків, у яких теорія одразу поєднується з практикою. Ви пишете код разом зі мною, бачите результат і розумієте, навіщо потрібен кожен крок.</p>
+<p>Курси підходять і тим, хто починає з нуля, і тим, хто вже знайомий з основами та хоче впорядкувати знання. Наприкінці кожного курсу ви збираєте власний невеликий проєкт, який можна показати друзям або додати до портфоліо.</p>
+<p>Не знаєте, з чого почати? Раджу такий шлях: спочатку HTML, потім CSS, а далі JavaScript. Так ви послідовно пройдете всі кроки створення сучасного сайту. Оберіть тему нижче, щоб дізнатися більше.</p>
+</section>
+
+<section class="topics" id="topics">
+<h2>Обери тему курсу</h2>
+<div class="tabs" role="group" aria-label="Теми курсів" id="tabs"></div>
+<div class="panel" id="panel" aria-live="polite"></div>
+</section>
+</main>
+<footer>© 2026 Максим Сергійович</footer>
+
+<script>
+var topics=[
+{n:"Веб-розробка",t:"HTML, CSS та JavaScript",d:"Створи свій перший сайт і навчись робити сучасні адаптивні сторінки.",l:["Верстка сторінок","Стилізація та адаптивність","Основи JavaScript"],m:"8 тижнів · для початківців"},
+{n:"HTML",t:"Курс HTML",d:"Основа будь-якого сайту: навчись створювати структуру сторінок.",l:["Теги, заголовки, абзаци","Посилання, зображення, списки","Таблиці та форми"],m:"3 тижні · для початківців"},
+{n:"CSS",t:"Курс CSS",d:"Зроби сторінки красивими: кольори, шрифти, відступи та адаптивність.",l:["Селектори та стилі","Flexbox і Grid","Адаптивна верстка"],m:"4 тижні · після HTML"},
+{n:"JavaScript",t:"Курс JavaScript",d:"Оживи сайт: кнопки, форми, анімації та інтерактивність.",l:["Змінні, умови, цикли, функції","Робота з DOM і подіями","Міні-проєкт: інтерактивна сторінка"],m:"6 тижнів · після HTML і CSS"},
+{n:"Python",t:"Програмування на Python",d:"Найзручніша мова для старту: автоматизація, скрипти, аналіз даних.",l:["Змінні, цикли, функції","Робота з файлами","Міні-проєкти"],m:"10 тижнів · для початківців"},
+{n:"Дизайн",t:"UI/UX дизайн",d:"Навчись проєктувати зручні інтерфейси для сайтів і застосунків.",l:["Основи композиції та кольору","Прототипи у Figma","Дослідження користувачів"],m:"6 тижнів · для початківців"},
+{n:"Бази даних",t:"SQL та бази даних",d:"Зрозумій, як зберігати та швидко знаходити дані.",l:["Таблиці та зв’язки","Запити SELECT, JOIN","Проєктування бази"],m:"5 тижнів · базовий рівень"}
+];
+var tabs=document.getElementById("tabs"),panel=document.getElementById("panel");
+function show(i){
+var t=topics[i];
+panel.innerHTML="<h3></h3><p></p><ul></ul><div class='meta'></div><p class='extra'></p>";
+panel.querySelector("h3").textContent=t.t;
+panel.querySelector("p").textContent=t.d;
+t.l.forEach(function(x){var li=document.createElement("li");li.textContent=x;panel.querySelector("ul").appendChild(li)});
+panel.querySelector(".meta").textContent=t.m;
+panel.querySelector(".extra").textContent="Заняття проходять у зручному темпі: кожен урок містить пояснення, приклади та домашнє завдання. Наприкінці курсу ви виконаєте практичну роботу, а я допоможу розібрати помилки та дам поради, як рухатися далі.";
+Array.prototype.forEach.call(tabs.children,function(b,j){b.setAttribute("aria-pressed",j===i)});
+}
+topics.forEach(function(t,i){var b=document.createElement("button");b.textContent=t.n;b.onclick=function(){show(i)};tabs.appendChild(b)});
+show(0);
+</script>
+</body>
+</html>
